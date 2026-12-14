@@ -119,7 +119,17 @@ are the ones stated in the problem statement and are readily available online.
 | Frontend | Streamlit |
 | Experiment Tracking | MLflow |
 
+---
+
 ## Team
 
-*Ankit Kumar Sinha · Vaidik Maheshwari · Bhawesh Kumar Agrawal*
+*Ankit Kumar Sinha · Vaidik Maheshwari · Bhawesh Kumar Agrawal*  
 Problem Statement by Coding Club IIT Guwahati
+
+---
+
+## Certificate
+
+Completed under the **Coding Club, IIT Guwahati** problem statement.
+
+- [View Certificate (Google Drive)](https://drive.google.com/file/d/1cO3nax51HPzwdNhpjbr48CjMZCCPmOPF/view?usp=sharing)
